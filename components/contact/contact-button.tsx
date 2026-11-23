@@ -5,7 +5,7 @@ import { Check, Copy, Mail } from "lucide-react";
 import { useState } from "react";
 import type { ReactNode } from "react";
 
-const EMAIL = "hello@example.com";
+const EMAIL = "ajajm677@gmail.com";
 const EASE = [0.22, 1, 0.36, 1] as const;
 
 export function ContactButton(): ReactNode {
@@ -28,7 +28,7 @@ export function ContactButton(): ReactNode {
         document.execCommand("copy");
         setCopied(true);
         window.setTimeout(() => setCopied(false), 1600);
-      } catch {}
+      } catch { }
       document.body.removeChild(ta);
     }
   };

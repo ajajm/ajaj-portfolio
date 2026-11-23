@@ -5,17 +5,17 @@ export const siteConfig = {
   description:
     "A modern, accessible portfolio template built with Next.js, Tailwind CSS, and TypeScript.",
   url: "https://example.com",
-  ogImage: "/og-image.png",
-  creator: "@yourhandle",
+  ogImage: "/ajaj-pfp.png",
+  creator: "@ajajm677",
   authors: [
     {
-      name: "Your Name",
+      name: "Md Ajaj",
       url: "https://example.com",
     },
   ],
   keywords: [
     "portfolio",
-    "personal site",
+    "best candidate for ai&ml engineer",
     "Next.js",
     "React",
     "Tailwind CSS",
