@@ -26,17 +26,17 @@ export default function AboutPage(): ReactNode {
         <FadeIn delay={0.5}>
           <div className="rounded-4xl border border-foreground/5 bg-foreground/1.5 p-8 sm:p-12 dark:bg-foreground/3">
             <h1 className="font-serif text-[1.75rem] font-medium tracking-tight text-foreground sm:text-[2rem]">
-              Hello! I&rsquo;m <span className="border-b border-foreground/30 pb-0.5">Josh Mercer</span>.
+              Hello! I&rsquo;m <span className="border-b border-foreground/30 pb-0.5">Md Ajaj</span>.
             </h1>
             <div className="mt-8 space-y-6 text-[17px] leading-[1.7] tracking-tight text-foreground/75 sm:text-[18px]">
               <p>
-                A <strong className="font-semibold text-foreground">product designer and frontend engineer</strong> passionate about building intuitive, human-centered digital experiences. With a background in <strong className="font-semibold text-foreground">visual craft</strong> and <strong className="font-semibold text-foreground">interaction design</strong>, I bring a unique blend of design thinking and technical execution to every project.
+                I am a <strong className="font-semibold text-foreground">CS undergraduate</strong> working toward a career as a software engineer, with a strong focus on  <strong className="font-semibold text-foreground">applied Generative AI</strong> and <strong className="font-semibold text-foreground">AI agent systems</strong>, my interests lie in building practical systems aligned with real world use casesnot academic only experiments.
               </p>
               <p>
-                My journey into design began when I realized how often good user experience was missing from powerful tools. That led me to embrace <strong className="font-semibold text-foreground">user-centered design</strong> as both a mindset and a craft, one that balances clarity, creativity, and functionality.
+                I primarily work with Python, C, developing backend logic, automation workflows and AI powered applications.
               </p>
               <p>
-                Currently leading design at small product teams shipping software for <strong className="font-semibold text-foreground">creative professionals</strong>, I&rsquo;m always looking for opportunities to <strong className="font-semibold text-foreground">shape thoughtful interfaces and build scalable design systems</strong>.
+                I value structured <strong className="font-semibold text-foreground">problem solving, clean implementations and continuous improvement </strong>through real, production oriented projects. I’m always looking for opportunities to shape thoughtful interfaces and build scalable design systems.
               </p>
             </div>
           </div>

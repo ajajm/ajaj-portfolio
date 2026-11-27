@@ -9,20 +9,10 @@ type Entry = {
 
 const ENTRIES: Entry[] = [
   {
-    school: "Rhode Island School of Design",
-    degree: "BFA, Graphic Design",
-    period: "2013 – 2017",
-  },
-  {
-    school: "Stanford University",
-    degree: "HCI Certificate, d.school",
-    period: "2018",
-  },
-  {
-    school: "Bruno Simon's Three.js Journey",
-    degree: "WebGL & Shaders",
-    period: "2022",
-  },
+    school: "DY Patil International University",
+    degree: "Bachelor of Technology in Computer Science and Engineering",
+    period: "2024 – 2028",
+  }
 ];
 
 const ROW_HEIGHT = 64;

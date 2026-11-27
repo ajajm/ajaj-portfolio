@@ -14,53 +14,19 @@ type Entry = {
 
 const ENTRIES: Entry[] = [
   {
-    company: "Linear",
-    role: "Senior Design Engineer",
-    period: "Mar 2024 – Present",
-    slug: "linear",
+    company: "Infotact Solutions",
+    role: "Software Intern",
+    period: "May 2026 – July 2026",
+    slug: "infotact solutions",
     brand: "#5E6AD2",
   },
   {
-    company: "Vercel",
-    role: "Product Designer",
-    period: "Aug 2022 – Feb 2024",
-    slug: "vercel",
+    company: "Google",
+    role: "Student Ambassador",
+    period: "Sep 2025 – Feb 2026",
+    slug: "google",
     brand: "#0a0a0a",
-  },
-  {
-    company: "Stripe",
-    role: "Design Engineer",
-    period: "Jun 2021 – Jul 2022",
-    slug: "stripe",
-    brand: "#635BFF",
-  },
-  {
-    company: "Figma",
-    role: "UI Engineer",
-    period: "Sep 2019 – May 2021",
-    slug: "figma",
-    brand: "#A259FF",
-  },
-  {
-    company: "Notion",
-    role: "Product Designer",
-    period: "Jan 2018 – Aug 2019",
-    slug: "notion",
-    brand: "#111111",
-  },
-  {
-    company: "Airbnb",
-    role: "Design Intern",
-    period: "May 2017 – Dec 2017",
-    slug: "airbnb",
-    brand: "#FF5A5F",
-  },
-  {
-    company: "Freelance",
-    role: "Designer & Developer",
-    period: "2015 – 2017",
-    brand: "#0AE448",
-  },
+  }
 ];
 
 const COLLAPSED_COUNT = 2.5;
@@ -81,9 +47,8 @@ export function Experience(): ReactNode {
         Experience
       </h3>
       <div
-        className={`border-foreground/5 bg-foreground/2 dark:bg-foreground/5 relative overflow-hidden rounded-4xl border px-2 pt-2 sm:px-4 sm:pt-4 ${
-          open ? "pb-2 sm:pb-4" : "pb-0"
-        }`}
+        className={`border-foreground/5 bg-foreground/2 dark:bg-foreground/5 relative overflow-hidden rounded-4xl border px-2 pt-2 sm:px-4 sm:pt-4 ${open ? "pb-2 sm:pb-4" : "pb-0"
+          }`}
       >
         <motion.div
           className="relative"
@@ -145,11 +110,10 @@ export function Experience(): ReactNode {
             type="button"
             onClick={() => setOpen((v) => !v)}
             aria-expanded={open}
-            className={`focus-ring text-foreground flex w-full cursor-pointer items-center justify-center gap-1.5 bg-transparent text-[15px] font-medium tracking-tight ${
-              open
-                ? "relative mt-4"
-                : "absolute inset-x-0 bottom-0 z-10 py-3 sm:py-4"
-            }`}
+            className={`focus-ring text-foreground flex w-full cursor-pointer items-center justify-center gap-1.5 bg-transparent text-[15px] font-medium tracking-tight ${open
+              ? "relative mt-4"
+              : "absolute inset-x-0 bottom-0 z-10 py-3 sm:py-4"
+              }`}
           >
             {open ? "Show less" : `Show ${hiddenCount} more`}
             <motion.span

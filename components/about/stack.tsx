@@ -13,21 +13,23 @@ type Chip = {
 
 const CHIPS: Chip[] = [
   {
-    label: "Figma",
-    slug: "figma",
+    label: "Python",
+    slug: "Python",
     bg: "#1f1f1f",
     fg: "#ffffff",
-    iconUrl: "https://svgl.app/library/figma.svg",
+    iconUrl: "https://svgl.app/library/python.svg",
   },
-  { label: "React", slug: "react", bg: "#1FB6CB", fg: "#ffffff" },
-  { label: "Next.js", slug: "nextdotjs", bg: "#1f1f1f", fg: "#ffffff" },
-  { label: "TypeScript", slug: "typescript", bg: "#2F74C0", fg: "#ffffff" },
-  { label: "shadcn/ui", slug: "shadcnui", bg: "#5b54ff", fg: "#ffffff" },
+  { label: "C", slug: "c", bg: "#1FB6CB", fg: "#ffffff" },
+  { label: "SQL", slug: "sql", bg: "#1f1f1f", fg: "#ffffff" },
+  { label: "PyTorch", slug: "pytorch", bg: "#2F74C0", fg: "#ffffff" },
+  { label: "Scikit-Learn", slug: "scikit-learn", bg: "#5b54ff", fg: "#ffffff" },
   { label: "Cursor", slug: "cursor", bg: "#111111", fg: "#ffffff" },
-  { label: "GSAP", slug: "gsap", bg: "#0AE448", fg: "#0a0a0a" },
+  { label: "Hugging Face", slug: "huggin", bg: "#0AE448", fg: "#0a0a0a" },
+  { label: "LangChain", slug: "langchain", bg: "#181717", fg: "#ffffff" },
+  { label: "Docker", slug: "docker", bg: "#181717", fg: "#ffffff" },
+  { label: "AWS", slug: "aws", bg: "#181717", fg: "#ffffff" },
   { label: "GitHub", slug: "github", bg: "#181717", fg: "#ffffff" },
   { label: "Vercel", slug: "vercel", bg: "#0a0a0a", fg: "#ffffff" },
-  { label: "Tailwind CSS", slug: "tailwindcss", bg: "#2BBCF5", fg: "#ffffff" },
 ];
 
 const CHIP_RADIUS = 14;
