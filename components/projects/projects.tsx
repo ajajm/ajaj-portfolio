@@ -55,7 +55,7 @@ const PROJECTS: Project[] = [
     title: "A two week brand and product sprint for a creative studio.",
     description:
       "End to end identity, marketing site, and a small product surface designed to feel quietly confident across every touchpoint.",
-    meta: "Product & Brand Designer, 2025",
+    meta: "Product  Brand Designer, 2025",
     imageRatio: 1024 / 768,
     image:
       "https://cdn.dribbble.com/userupload/24599416/file/original-1ae5075dcd129aebb16bdbca24b41ac7.png?resize=1024x768&vertical=center",
