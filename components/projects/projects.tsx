@@ -1,19 +1,9 @@
-import {
-  ArrowRight,
-  Bot,
-  Camera,
-  Compass,
-  Layers,
-  LineChart,
-  Sparkles,
-  Wand2,
-} from "lucide-react";
+import { ArrowRight, Compass, Sparkles } from "lucide-react";
 import type { ComponentType, ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 
 import { FadeIn } from "@/components/ui/motion-primitives";
-import robots from "@/app/robots";
 
 /**
  * Project imagery below is mockup-only. All visuals are sourced from
